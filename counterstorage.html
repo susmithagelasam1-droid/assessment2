@@ -9,14 +9,14 @@
         function inc(){
             count++;
             window.localStorage.setItem("count",count);
-            document.getElementById("countDisplay").innerText=count;
+            document.getElementById("c1").innerText=count;
         }
         function dec(){
             count--;
-            window.localStorage.setItem("c1",count);
+            window.localStorage.setItem("count",count);
             document.getElementById("c1").innerText=count;
         }
-        var counter = window.localStorage.getItem("c1");
+        var counter = window.localStorage.getItem("count");
         if(counter != null){
             count = parseInt(counter);
             document.getElementById("c1").innerText=count;
